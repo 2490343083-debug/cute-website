@@ -23,52 +23,34 @@ interface PhotoMemory {
 const PHOTO_MEMORIES: PhotoMemory[] = [
   {
     id: 1,
-    imageUrl:
-      "https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=400&fit=crop",
-    title: "Our First Date",
+    imageUrl: "/images/photo (3).jpeg",
+    title: "Our First Meet",
     description:
-      "The day everything started. I remember your smile perfectly 💕",
-    wish: "May we have countless more moments like this one together",
+      "Kamu inget gk ekskul tennis kita dulu? Aku pertama kali ketemu kamu di tempat latihan tapi aku masih malu buat nyapa jadinya cuman berani foto lapangan yang penting ada kamunya hehe",
+    wish: "Untungnya sekarang kita udah deket banget, semoga kita bisa terus deket dan selalu support satu sama lain yaa",
   },
   {
     id: 2,
-    imageUrl:
-      "https://i.pinimg.com/webp/1200x/c7/d6/24/c7d624a0744f2928bf5f60aaf1d975da.webp",
-    title: "Cute Moments Together",
-    description: "The little things matter the most when I'm with you 🌸",
-    wish: "May we cherish every small moment forever",
+    imageUrl: "/images/photo (1).jpeg",
+    title: "First Cute Bear",
+    description: "Beruangnya lucuu kann? tapi masih lucuan kamu sih",
+    wish: "Dijaga yaa beruangnya",
   },
   {
     id: 3,
-    imageUrl:
-      "https://i.pinimg.com/736x/20/bc/96/20bc96fb498b0737b67f937ba3b24ca0.jpg",
+    imageUrl: "/images/photo (4).jpeg",
     title: "Happy Memories",
-    description: "Your laughter is my favorite sound ✨",
-    wish: "May your happiness never fade, ever",
+    description:
+      "Hari pertama kamu jadi dokter, aku seneng banget bisa nemenin kamu di hari spesial itu, kamu cantik banget waktu itu, lihat muka kamu yang sangat bersemangat dan bahagia itu wkwk",
+    wish: "Ingat istirahat dengan baik yaa",
   },
   {
     id: 4,
-    imageUrl:
-      "https://i.pinimg.com/736x/a2/c0/e2/a2c0e2f2e8899354a76d3752a1813ca8.jpg",
-    title: "Adventures with You",
-    description: "Exploring the world is more fun with you by my side 🎀",
-    wish: "May we discover endless adventures together",
-  },
-  {
-    id: 5,
-    imageUrl:
-      "https://i.pinimg.com/736x/20/bc/96/20bc96fb498b0737b67f937ba3b24ca0.jpg",
-    title: "Adventures with You",
-    description: "Exploring the world is more fun with you by my side 🎀",
-    wish: "May we discover endless adventures together",
-  },
-  {
-    id: 6,
-    imageUrl:
-      "https://i.pinimg.com/736x/20/bc/96/20bc96fb498b0737b67f937ba3b24ca0.jpg",
-    title: "Adventures with You",
-    description: "Exploring the world is more fun with you by my side 🎀",
-    wish: "May we discover endless adventures together",
+    imageUrl: "/images/photo (2).jpeg",
+    title: "My Little Sunshine",
+    description:
+      "Semangat yaa ngejarnya mimpinya jadi dokter, aku yakin kamu pasti bisa",
+    wish: "You are more than capable of achieving your dreams, and I’ll be here cheering you on every step of the way!",
   },
 ];
 
@@ -79,11 +61,11 @@ export const RewardScreen: React.FC = () => {
   const [isFullScreen, setIsFullScreen] = useState(false);
 
   const SPECIAL_MESSAGES = [
-    "Thank you for being the most amazing person in my life 💕",
-    "Your smile brightens every single day of mine ✨",
-    "I love you more than words could ever express 🌹",
-    "You make everything better just by being there 💖",
-    "Forever grateful for your love and kindness 🌸",
+    `Selamat ulang tahun, sayang—jujur aku kagum sama kamu yang bisa ngejar dunia kedokteran yang berat sambil tetap total di dunia cosplay, itu nggak semua orang bisa lakuin.
+Kalau lagi capek atau ngerasa berat, ingat aja kamu nggak sendirian, aku selalu di sini buat nemenin dan support kamu, apa pun yang terjadi.
+`,
+    `“Chase your dreams at your own pace, I’ll be right here—proud of you in every step you take.”`,
+    `“Keep healing others, but never forget to take care of your own heart—because even heroes deserve to rest.”`,
   ];
 
   return (
@@ -109,10 +91,11 @@ export const RewardScreen: React.FC = () => {
           className="text-center"
         >
           <h1 className="text-4xl font-display font-bold text-pink-600 mb-2">
-            Happy Birthday! 🎉
+            Happy Birthday Julie!
           </h1>
           <p className="text-lg text-gray-600 font-rounded">
-            You won! Here's your special gift 🎁
+            Selamat ulang tahun, wanita paling kuat dan cantik yang pernah aku
+            kenal!
           </p>
         </motion.div>
 
@@ -144,7 +127,7 @@ export const RewardScreen: React.FC = () => {
         </motion.div>
 
         {/* Personal Wishes */}
-        <motion.div
+        {/* <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.2 }}
@@ -160,7 +143,7 @@ export const RewardScreen: React.FC = () => {
             <p>🎀 May you know how special and loved you are</p>
             <p>💫 May every day bring you closer to your happiness</p>
           </div>
-        </motion.div>
+        </motion.div> */}
 
         {/* Photo Memories Gallery - Horizontal Scrolling with Pink Slider */}
         <motion.div
@@ -251,7 +234,7 @@ export const RewardScreen: React.FC = () => {
           </div>
 
           <p className="text-xs text-gray-500 text-center mt-4 font-rounded">
-            Scroll horizontally to see all memories 💕
+            Scroll horizontally to see all memories
           </p>
         </motion.div>
 
@@ -274,7 +257,9 @@ export const RewardScreen: React.FC = () => {
                 exit={{ scale: 0.8, opacity: 0 }}
                 onClick={(e) => e.stopPropagation()}
                 className={`bg-white rounded-2xl shadow-2xl p-0 overflow-hidden transition-all ${
-                  isFullScreen ? "w-11/12 h-5/6" : "w-full sm:w-11/12 md:max-w-2xl lg:max-w-4xl"
+                  isFullScreen
+                    ? "w-11/12 h-5/6"
+                    : "w-full sm:w-11/12 md:max-w-2xl lg:max-w-4xl"
                 }`}
               >
                 {/* Header with Close and Fullscreen Toggle */}
@@ -397,10 +382,10 @@ export const RewardScreen: React.FC = () => {
           className="text-center"
         >
           <p className="text-lg font-display font-bold text-pink-600 mb-2">
-            With all my love 💕
+            💖 With all my love 💖
           </p>
           <p className="text-sm text-gray-600 font-rounded">
-            Forever grateful for you 🌹
+            From your Forever Admirer
           </p>
         </motion.div>
 
@@ -414,12 +399,12 @@ export const RewardScreen: React.FC = () => {
           <CuteButton onClick={() => setShowConfetti(true)}>
             Celebrate Again! 🎊
           </CuteButton>
-          <CuteButton
+          {/* <CuteButton
             onClick={resetGame}
             className="bg-gradient-to-r from-lavender to-baby-blue"
           >
             Play Again 🔄
-          </CuteButton>
+          </CuteButton> */}
         </motion.div>
       </div>
     </CardWindow>

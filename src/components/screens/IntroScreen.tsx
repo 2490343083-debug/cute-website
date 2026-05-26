@@ -28,7 +28,7 @@ export const IntroScreen: React.FC = () => {
             transition={{ delay: 0.5 }}
             className="text-3xl font-display font-bold text-pink-600"
           >
-            Hello Hannie 💕
+            Hello Julie
           </motion.h1>
 
           <motion.p
@@ -37,16 +37,8 @@ export const IntroScreen: React.FC = () => {
             transition={{ delay: 0.7 }}
             className="text-lg text-gray-700 font-rounded"
           >
-            I made something special for you...
-          </motion.p>
-
-          <motion.p
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.9 }}
-            className="text-gray-600 font-rounded"
-          >
-            Please don't forget to eat, yeah? 🍙
+            Hari ini, hari spesial buat kamu! Aku punya sesuatu nih buat kamu,
+            luangin waktu kamu sebentar yaa
           </motion.p>
         </div>
 
@@ -55,7 +47,7 @@ export const IntroScreen: React.FC = () => {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 1.1 }}
         >
-          <CuteButton onClick={() => setScreen("story")}>okayy 💕</CuteButton>
+          <CuteButton onClick={() => setScreen("story")}>okayy</CuteButton>
         </motion.div>
       </div>
     </CardWindow>

@@ -111,7 +111,7 @@ export const MemoryGameScreen: React.FC = () => {
           className="text-center"
         >
           <h2 className="text-2xl font-display font-bold text-pink-600 mb-2">
-            Memory Match Game 💕
+            Memory Match Game
           </h2>
           <p className="text-sm text-gray-600 font-rounded">
             Find all the matching pairs!

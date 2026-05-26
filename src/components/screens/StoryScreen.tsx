@@ -28,7 +28,7 @@ export const StoryScreen: React.FC = () => {
             transition={{ delay: 0.5 }}
             className="text-2xl font-display font-bold text-pink-600"
           >
-            Let's Play a Game! 🎮
+            Matching Games
           </motion.h2>
 
           <motion.p
@@ -37,16 +37,7 @@ export const StoryScreen: React.FC = () => {
             transition={{ delay: 0.7 }}
             className="text-lg text-gray-700 font-rounded leading-relaxed"
           >
-            I have a special memory matching game for you...
-          </motion.p>
-
-          <motion.p
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.9 }}
-            className="text-gray-600 font-rounded"
-          >
-            Find all the matching pairs and win a special reward! ✨
+            Main game dulu yuk kamu harus mencocokkan kartu-kartu yang sama.
           </motion.p>
 
           <motion.div
@@ -55,7 +46,7 @@ export const StoryScreen: React.FC = () => {
             transition={{ delay: 1.1 }}
             className="text-sm text-pink-500 font-display font-semibold mt-2"
           >
-            The reward? My special messages and memories for you 💕
+            Nanti ada hal spesial yang menunggu kamu di akhir permainan 💕
           </motion.div>
         </div>
 
